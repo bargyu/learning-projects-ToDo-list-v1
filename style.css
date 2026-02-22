@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 350px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 16px;
+    background: #245be8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #123897;
+}
+
+#todoList {
+    margin-top: 20px;
+    padding: 0;
+    list-style: none;
+}
+
+#todoList li {
+    background: #eef2ff;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none !important;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+li {
+    transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.3s ease;
+    max-height: 50px;
+    overflow: hidden;
+}
+
+li.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+li.hide {
+    opacity: 0;
+    transform: translateX(20px);
+}
+
+li.filtered-out {
+    opacity: 0;
+    transform: translateX(20px);
+    max-height: 0;
+    pointer-events: none;
+}
+
+/* DARK MODE – teljes, egységes, modern */
+
+body.dark {
+    background-color: rgba(147, 53, 53, 0);
+    color: #f0f0f0;
+}
+
+/* Hozzáadás gomb sötét módban */
+body.dark button {
+    background-color: #3150a8; /* sötét, mély kék */
+    color: #e5e7eb;
+}
+
+body.dark button:hover {
+    background-color: #1a357c; /* még egy árnyalattal sötétebb */
+}
+
+
+/* Kártya */
+body.dark .card {
+    background-color: #2a2a2a;
+    border-color: #444;
+}
+
+/* Input mező */
+body.dark input[type="text"] {
+    background-color: #333;
+    color: #f0f0f0;
+    border: 1px solid #555;
+}
+
+body.dark input[type="text"]::placeholder {
+    color: #888;
+}
+
+/* Lista konténer */
+body.dark #todoList {
+
+    border-radius: 8px;
+}
+
+/* Listaelemek */
+body.dark #todoList li {
+    background-color: #3a3a3a;
+    color: #e6e6e6;
+    border-bottom: 1px solid #333;
+}
+
+body.dark #todoList li:last-child {
+    border-bottom: none;
+}
+
+/* Kész (completed) elem */
+body.dark li.completed {
+    background-color: #333;
+    color: #999;
+}
+
+/* Delete gomb */
+body.dark .delete-btn {
+    background-color: #606060;
+    color: #c5c5c5;
+}
+
+body.dark .delete-btn:hover {
+    background-color: #9e2525;
+}
+
+/* Szűrőgombok */
+body.dark #filters button {
+    background-color: #333;
+    color: #eee;
+}
+
+body.dark #filters button.active {
+    background-color: #2c4a9a;
+    color: white;
+}
+
+/* Checkbox */
+body.dark input[type="checkbox"] {
+    accent-color: #2c4a9a;
+}
+
+/* Sötét mód kapcsoló gomb – dark mode */
+body.dark #themeToggle {
+    background-color: #2c4a9a;   /* mély, tompított kék */
+    color: #e5e7eb;
+    border: 1px solid #2c4a9a;
+}
+
+body.dark #themeToggle:hover {
+    background-color: #0068ff;   /* finoman sötétebb hover */
+}
+
+#filters {
+    margin: 10px 0;
+    display: flex;
+    gap: 10px;
+}
+
+#filters button {
+    padding: 6px 12px;
+    border: none;
+    background: #ececec;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#filters button.active {
+    background: #245be8;
+    color: white;
+}
+
+#todoList {
+    margin-top: 5px;
+    padding-top: 5px;
+}
+
+body.dark input[type="checkbox"] {
+    accent-color: #162845;
+}
+
+body.dark #todoList {
+    margin-top: 5px;
+    padding-top: 5px;
+    border-top: 1px solid #333;
+}
+
+
+
+
